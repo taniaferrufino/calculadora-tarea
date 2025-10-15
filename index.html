@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Manejo de Formularios</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="static/css/main.css" rel="stylesheet">
+</head>
+
+<body>
+  <main>
+    <h1>Manejo de formularios</h1>
+    <h4>Capturas de eventos con JavaScript</h4>
+    <div>
+      <form class="formulario" id="form-suma">
+        <div class="form-container">
+          <div class="form-group">
+            <label class="form-label" for="numero_uno">Numero uno</label>
+            <input class="form-input" type="number" id="numero_uno" name="numero_uno" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="numero_dos">Numero dos</label>
+            <input class="form-input" type="number" id="numero_dos" name="numero_dos" />
+          </div>
+          <div class="form-group">
+            <label class="form-label">Operación</label>
+            <div class="form-operations">
+              <label><input type="radio" name="operacion" value="sumar" checked> Sumar</label>
+              <label><input type="radio" name="operacion" value="restar"> Restar</label>
+              <label><input type="radio" name="operacion" value="multiplicar"> Multiplicar</label>
+              <label><input type="radio" name="operacion" value="dividir"> Dividir</label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="resultado">Resultado</label>
+            <input class="form-input" type="number" id="resultado" name="resultado" />
+          </div>
+          <div class="form-group">
+            <button class="btn" type="submit" id="submit">Calcular</button>
+            <button class="btn" type="reset" id="reset">Limpiar</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </main>
+  <script src="static/js/main.js"></script>
+</body>
+
+</html>
